@@ -1,0 +1,22 @@
+{
+  "猫": [
+    { "name": "橘猫", "rarity": "普通", "image_url": "https://example.com/images/orange_cat.jpg" },
+    { "name": "黑猫", "rarity": "普通", "image_url": "https://example.com/images/black_cat.jpg" },
+    { "name": "白猫", "rarity": "普通", "image_url": "https://example.com/images/white_cat.jpg" },
+    { "name": "狸花猫", "rarity": "普通", "image_url": "https://example.com/images/lihua.jpg" },
+    { "name": "三花猫", "rarity": "稀有", "image_url": "https://example.com/images/calico.jpg" },
+    { "name": "奶牛猫", "rarity": "普通", "image_url": "https://example.com/images/cow_cat.jpg" },
+    { "name": "布偶猫", "rarity": "稀有", "image_url": "https://example.com/images/ragdoll.jpg" },
+    { "name": "英短", "rarity": "稀有", "image_url": "https://example.com/images/british_shorthair.jpg" }
+  ],
+  "狗": [
+    { "name": "柴犬", "rarity": "普通", "image_url": "https://example.com/images/shiba.jpg" },
+    { "name": "金毛", "rarity": "普通", "image_url": "https://example.com/images/golden.jpg" },
+    { "name": "拉布拉多", "rarity": "普通", "image_url": "https://example.com/images/labrador.jpg" },
+    { "name": "柯基", "rarity": "普通", "image_url": "https://example.com/images/corgi.jpg" },
+    { "name": "哈士奇", "rarity": "稀有", "image_url": "https://example.com/images/husky.jpg" },
+    { "name": "萨摩耶", "rarity": "稀有", "image_url": "https://example.com/images/samoyed.jpg" },
+    { "name": "泰迪", "rarity": "普通", "image_url": "https://example.com/images/poodle.jpg" },
+    { "name": "边牧", "rarity": "稀有", "image_url": "https://example.com/images/border_collie.jpg" }
+  ]
+}

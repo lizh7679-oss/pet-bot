@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  discord-bot:
+    build: .
+    container_name: discord-pet-bot
+    restart: unless-stopped
+    env_file:
+      - .env                     # 加载 .env 中的环境变量
+    environment:
+      - DB_FILE=/app/data/adoptions.db
+    volumes:
+      - ./data:/app/data
+      - ./adoptions.db:/app/adoptions.db
