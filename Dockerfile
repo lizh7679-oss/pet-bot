@@ -17,8 +17,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY bot.py config.py ./
 COPY data ./data
 
-# 创建数据卷挂载点（用于数据库持久化）
-VOLUME ["/app/data", "/app/adoptions.db"]
+# 创建数据目录并赋予写权限
+RUN mkdir -p /app/data && chmod 777 /app/data
 
 # 暴露端口（如果需要，Discord机器人不需要暴露端口，但可以保留）
 EXPOSE 8080

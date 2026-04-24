@@ -1,5 +1,5 @@
 {
-  "template": "一只{color}的{species_name}，{ears}，{eyes}，{tail}，{body}，{markings}。它看起来{personality_desc}。",
+  "template": "一只{color}的{species_name}，{ears}，{eyes}，{tail}，{body}，{mark}。它看起来{personality_desc}。",
   "personality_desc": {
     "活泼": "精力旺盛，不停摇着尾巴",
     "胆小": "小心翼翼地看着四周",
